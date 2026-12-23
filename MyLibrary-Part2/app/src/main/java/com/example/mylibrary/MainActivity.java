@@ -145,7 +145,6 @@ public class MainActivity extends AppCompatActivity {
                     m_StatusTextView.setText("read " + percent + "% of the book");
                 })
                 .addOnFailureListener(e -> m_StatusTextView.setText("הטעינה נכשלה: " + e.getMessage()));
-
     }
 
     boolean checkEditTextEmpty(EditText editText) {
